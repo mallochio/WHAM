@@ -15,7 +15,7 @@ GROQ_MODEL = "llama-3.2-90b-vision-preview"
 MISTRAL_ENDPOINT = "https://api.mistral.ai/v1/"
 MISTRAL_MODEL = "pixtral-large-latest"
 
-QUERY = """
+QUERY = """ 
 Analyze this overhead fisheye camera image with person segmentation masks:
 - The image is from a ceiling-mounted omnidirectional camera
 - Person segmentation masks are overlaid in semi-transparent color
